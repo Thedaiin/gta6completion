@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GTA 6 100% Completion Checklist</title>
+<meta name="description" content="A free GTA 6 100% completion tracker with all 35 requirements, short explanations and an efficient order. Progress saves in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 100% Completion Checklist">
+<meta property="og:description" content="Track all 35 requirements for 100% completion, with tips and an efficient order.">
+<meta name="theme-color" content="#e6347a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✅%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7f0;--surface:#ffffff;--ink:#2a1636;--muted:#7a6585;--line:#ecd9e6;--pink:#e6347a;--teal:#0e9e9a;--gold:#d98e00;--head-bg:#2a1636;--head-ink:#ffffff;--head-sub:#ead6f0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1a0f26;--surface:#261638;--ink:#fbeaf4;--muted:#b69cc4;--line:#3d2754;--pink:#ff4f93;--teal:#2fd4c9;--gold:#ffbf3c;--head-bg:#4b2a70;--head-ink:#ffffff;--head-sub:#e6d0f2}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1a0f26;--surface:#261638;--ink:#fbeaf4;--muted:#b69cc4;--line:#3d2754;--pink:#ff4f93;--teal:#2fd4c9;--gold:#ffbf3c;--head-bg:#4b2a70;--head-ink:#ffffff;--head-sub:#e6d0f2}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Figtree,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 14px 48px}
+h1{font:400 clamp(2.2rem,9vw,3.6rem)/.95 Anton,Impact,sans-serif;margin:8px 0 6px}
+h1 span{color:var(--pink)}
+.sub{color:var(--muted);margin:0 0 16px}
+.total{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.big{display:flex;align-items:baseline;gap:10px}
+.big b{font:400 3rem/1 Anton,Impact,sans-serif;color:var(--pink)}
+.cnt{color:var(--muted);font-size:.9rem}
+.bar{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--gold));transition:width .3s}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+button,input{font:inherit;color:var(--ink)}
+.btn{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;min-height:40px}
+.btn:hover{border-color:var(--pink)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:16px;background:var(--head-bg);color:var(--head-ink);border-left:6px solid var(--pink);display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary h2{margin:0;font:400 1.8rem/1.1 Anton,Impact,sans-serif;letter-spacing:.03em;color:var(--head-ink)}
+summary h2::before{content:"\25B8";display:inline-block;margin-right:10px;color:#ffbf3c;transition:transform .2s}
+details[open] summary h2::before{transform:rotate(90deg)}
+summary .cnt{color:var(--head-sub);font-weight:600}
+summary .gdesc{color:var(--head-sub)}
+summary .mini{background:rgba(255,255,255,.22)}
+summary .mini i{background:#ffbf3c}
+.mini{grid-column:1/-1;height:6px;background:var(--line);border-radius:9px;overflow:hidden}
+.mini i{display:block;height:100%;background:var(--teal);transition:width .3s}
+.row{border-top:1px solid var(--line);padding:10px 12px;display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center}
+.row .nm{font-weight:700;font-size:1.05rem;line-height:1.25}
+.row .hint{grid-column:1/-1;color:var(--muted);font-size:.9rem;margin-top:-2px}
+.row.on .nm{color:var(--gold)}
+.row.on .nm::after{content:" ✓"}
+.ctl{display:flex;align-items:center;gap:4px}
+.ctl button{width:38px;height:38px;border-radius:9px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:1.2rem;line-height:1}
+.ctl button:hover{border-color:var(--pink)}
+.ctl input{width:84px;height:38px;text-align:center;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+.ctl .max{width:auto;padding:0 10px;font-size:.85rem}
+.rb{grid-column:1/-1;height:5px;background:var(--line);border-radius:9px;overflow:hidden}
+.rb i{display:block;height:100%;background:var(--pink);transition:width .25s}
+.row.on .rb i{background:var(--gold)}
+.hide-done .row.on{display:none}
+.gdesc{grid-column:1/-1;color:var(--muted);font-size:.9rem}
+.note{color:var(--muted);font-size:.85rem;margin-top:22px}
+</style>
+</head>
+<body>
+<main>
+  <h1>GTA 6 <span>100%</span> checklist</h1>
+  <p class="sub">Every requirement for 100% completion, listed in the most efficient order within each section. Progress saves on this device.</p>
+
+  <section class="total" aria-live="polite">
+    <div class="big"><b id="pct">0%</b><span id="tot" class="cnt"></span></div>
+    <div class="bar"><i id="barfill"></i></div>
+  </section>
+
+  <div class="tools">
+    <button class="btn" id="hideBtn" aria-pressed="false">Hide completed</button>
+    <button class="btn" id="expBtn">Collapse all</button>
+    <button class="btn" id="resetBtn">Reset progress</button>
+  </div>
+
+  <div id="list"></div>
+
+  <p class="note">Work down each section from the top, and scan vehicles and study animals (Discovery) alongside everything else. If you have not finished the story yet, start the early items as you play: the Kenton shipwreck quests from Chapter 1, Bret’s questline as Jason, scans, animals and optional tasks. Bank vaults and vehicle fencing are last in the first section on purpose. Targets come from several community guides that agree on the core numbers. A few differ slightly, so confirm against the in-game checklist (Progress, then Stats, then 100% Completion).</p>
+</main>
+
+<script>
+// [id, name, target, step, description]
+const GROUPS = [
+ ["Story and robberies", [
+  ["story","Finish the main story",1,1,"Finish the main story. Tap Done once you have. Still playing? Leave it unticked and work on the early items as you go."],
+  ["tasks","Do 100 optional jobs",100,1,"Any optional job counts, including Moses and Randy deliveries. There are hundreds, so you will pass 100 while doing the rest."],
+  ["gang","Clear all 39 Gang Operations",39,1,"Clear every one. They are the yellow masked icons on the map. They respawn later but only count once."],
+  ["bank","Rob all 22 banks",22,1,"14 small and 8 large banks. Small banks: loot the cash drawer and the safe. Large banks: also the vault."],
+  ["payday","Rob all 7 Payday Loan stores",7,1,"All 7 stores. Threaten the teller, take the counter cash and empty the backroom safe."],
+  ["smash","Finish 34 Smash ’n’ Grabs (jewelry and pawn shops)",34,1,"Jewelry stores and pawn shops. Smashing the cases is not enough: open the back room safe too."],
+  ["stick","Hold up 50 different shops (Stick Ups)",50,1,"Convenience stores, fast food places and liquor stores. Each store counts once, so rob 50 different ones."],
+  ["narc","Sell $100,000 of drugs to a fence",100000,5000,"Sell drugs from Gang Operations and Cocaine Flamingos to a fence."],
+  ["jewel","Sell $100,000 of jewelry to a fence",100000,5000,"Sell the jewelry from Smash ’n’ Grabs to a fence."],
+  ["bills","Launder $250,000 of marked bills",250000,10000,"Launder the marked bills you get from banks and Payday Loans."],
+  ["vault","Crack all 8 bank vaults",8,1,"The 8 large banks. Do these last, together with the other big bank work."],
+  ["vfence","Sell $200,000 of stolen vehicles",200000,10000,"Sell stolen vehicles to Moses, at a Pay ’n’ Spray or to Randy. Do this in bulk at the end."]
+ ]],
+ ["Exploration and activities", [
+  ["kenton","Finish 5 Kenton shipwreck dives",5,1,"Shipwreck diving quests. 5 of 7 are needed, but finish all 7 because Underwater Discoveries depends on them."],
+  ["under","Find all 33 underwater discoveries",33,1,"Dive sites around the coast. Needs all 7 Kenton sets done first."],
+  ["bret","Finish all 15 of Bret’s Target Decks",15,1,"Complete Bret’s questline as Jason. Every deck must be fulfilled."],
+  ["waink","Scan 100 sights with the WAiNK app",100,1,"Scan landmarks, sculptures and similar sights with the WAiNK app."],
+  ["cards","Complete 15 collectible card sets",15,1,"Grab cards whenever you see them. 15 of 18 sets are needed, from 480 cards in total."],
+  ["mags","Find 30 magazines, books and comics",30,1,"Pick them up in passing. 30 of 34 are needed, and the 7 Book Swaps count too."],
+  ["med","Do 15 meditation spots",15,1,"15 of 18 are needed. Jason and Lucia count separately, so bring your partner and do each spot twice."],
+  ["flam","Shoot 100 cocaine flamingos",100,1,"Shoot flamingos with black and white beaks. 100 of 125 are needed. They also drop narcotics to fence."],
+  ["list","Unlock both music playlists",2,1,"Find and scan the special posters on the map to unlock each playlist. Track them in the Collections menu."],
+  ["styles","Discover 70 styles (tattoos, watches and more)",70,1,"Tattoos, watches and other style items. 70 of 79 are needed."],
+  ["hoops","Score at 90 different basketball hoops",90,1,"Score at 90 different hoops out of 100. Scoring at the same hoop twice adds nothing."],
+  ["vg","Play all 4 arcade video games",4,1,"Start each of the 4 arcade games once. You do not need to beat any of them."],
+  ["pool","Beat 5 pool opponents",5,1,"Beat 5 of the 7 pool opponents."],
+  ["golf","Play 2 mini golf courses",2,1,"Play at 2 mini golf locations."],
+  ["range","Win 42 gold medals at shooting ranges",42,1,"Gold on every range challenge, across 12 ranges including Griffin Shooting Range and Rodgers Ranch."],
+  ["drone","Finish 42 drone time trials",42,1,"14 Top Fun Drones spots with 3 trials each. Beat par on the first two to open the third, which you only need to finish."],
+  ["stunt","Land 300 stunts",300,1,"Base jumps, Knife Flights, Under the Bridges and stunt jumps all count in any mix. Under the Bridges is the fastest, with over 200 of them."],
+  ["races","Win 30 different races",30,1,"Win 30 of the 40 race locations (street, off-road and sea). Pick the easy ones."],
+  ["rchal","Earn 10 race challenge gold medals",10,1,"Gold on 10 of 13 race challenges. Skip the 3 hardest."],
+  ["chal","Complete 70 challenges",70,1,"Finish 70 of 80 in-game challenges. Save these for last, since many will already be done by then."]
+ ]],
+ ["Discovery", [
+  ["veh","Scan 200 different vehicle models",200,1,"Hold the WAiNK scan on any new vehicle model, including boats and aircraft. 200 of 277 are needed. Do this alongside everything else."],
+  ["ani","Study 100 different animals",100,1,"Use the binoculars on any new animal from a distance. 100 of 255 are needed, and a new dog breed counts as much as a cougar."],
+  ["weap","Find 50 different weapons",50,1,"Find or unlock weapons of any type. 50 of 66 are needed, and guns, melee and explosives all count."]
+ ]]
+];
+const GDESC = ["Robberies and selling the loot, plus the main story. Work down this list from the top.","Collectibles, mini games and challenges around the map. Clear one region at a time.","Fill these in as you play: scan every new vehicle and study every new animal you see."];
+const KEY = "gta6-100-v4";
+const DEFAULT = {};
+let prog = {...DEFAULT}, open = {}, hideDone = false;
+try { const r = JSON.parse(localStorage.getItem(KEY) || "null"); if (r) { prog = r.prog || {...DEFAULT}; open = r.open || {}; } } catch(e){}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify({prog, open})); } catch(e){} };
+const val = id => Math.max(0, prog[id] || 0);
+const fmt = (n, t) => t >= 1000 ? "$" + n.toLocaleString("en-US") : String(n);
+const esc = s => { const d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
+
+function render(){
+  const root = document.getElementById("list");
+  root.className = hideDone ? "hide-done" : "";
+  let sum = 0, cnt = 0, done = 0;
+  root.innerHTML = GROUPS.map(([gn, rows], g) => {
+    let gs = 0, gd = 0;
+    const html = rows.map(([id, nm, t, st, desc]) => {
+      const v = val(id), f = Math.min(1, v / t);
+      gs += f; sum += f; cnt++;
+      if (v >= t) { gd++; done++; }
+      return `<div class="row ${v >= t ? "on" : ""}">
+        <div><div class="nm">${esc(nm)}</div><div class="cnt">${fmt(v, t)} / ${fmt(t, t)}</div></div>
+        <div class="ctl">
+          <button data-k="${id}" data-d="-${st}" aria-label="Decrease ${esc(nm)}">−</button>
+          <input type="number" min="0" inputmode="numeric" value="${v}" data-in="${id}" aria-label="${esc(nm)} progress">
+          <button data-k="${id}" data-d="${st}" aria-label="Increase ${esc(nm)}">+</button>
+          <button class="max" data-k="${id}" data-max="${t}" aria-label="${v >= t ? "Mark " + esc(nm) + " not complete" : "Mark " + esc(nm) + " complete"}">${v >= t ? "Undo" : "Done"}</button>
+        </div>
+        <div class="hint">${esc(desc)}</div>
+        <div class="rb"><i style="width:${f * 100}%"></i></div>
+      </div>`;
+    }).join("");
+    return `<details data-g="${g}" ${open[g] !== false ? "open" : ""}>
+      <summary><h2>${gn}</h2><span class="cnt">${gd} / ${rows.length} done</span>
+      <span class="gdesc">${esc(GDESC[g])}</span>
+      <div class="mini"><i style="width:${gs / rows.length * 100}%"></i></div></summary>${html}</details>`;
+  }).join("");
+  const p = Math.floor(sum / cnt * 100);
+  document.getElementById("pct").textContent = p + "%";
+  document.getElementById("tot").textContent = done + " of " + cnt + " requirements done";
+  document.getElementById("barfill").style.width = p + "%";
+}
+
+function setVal(id, n){ prog[id] = Math.max(0, Math.floor(n) || 0); save(); render(); }
+const root = document.getElementById("list");
+root.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || !b.dataset.k) return;
+  if (b.dataset.max) setVal(b.dataset.k, val(b.dataset.k) >= +b.dataset.max ? 0 : +b.dataset.max);
+  else setVal(b.dataset.k, val(b.dataset.k) + +b.dataset.d);
+});
+root.addEventListener("change", e => { if (e.target.dataset.in) setVal(e.target.dataset.in, +e.target.value); });
+root.addEventListener("toggle", e => {
+  if (e.target.tagName === "DETAILS") { open[e.target.dataset.g] = e.target.open; save(); }
+}, true);
+document.getElementById("hideBtn").addEventListener("click", e => {
+  hideDone = !hideDone;
+  e.target.setAttribute("aria-pressed", hideDone);
+  e.target.textContent = hideDone ? "Show completed" : "Hide completed";
+  render();
+});
+let allOpen = GROUPS.some((_, g) => open[g] !== false);
+document.getElementById("expBtn").textContent = allOpen ? "Collapse all" : "Expand all";
+document.getElementById("expBtn").addEventListener("click", e => {
+  allOpen = !allOpen;
+  GROUPS.forEach((_, g) => open[g] = allOpen);
+  e.target.textContent = allOpen ? "Collapse all" : "Expand all";
+  save(); render();
+});
+const resetBtn = document.getElementById("resetBtn");
+let resetTimer = null;
+function disarmReset(){
+  clearTimeout(resetTimer); resetTimer = null;
+  resetBtn.textContent = "Reset progress"; resetBtn.style.borderColor = "";
+}
+resetBtn.addEventListener("click", () => {
+  if (resetTimer === null) {
+    resetBtn.textContent = "Tap again to confirm";
+    resetBtn.style.borderColor = "var(--pink)";
+    resetTimer = setTimeout(disarmReset, 4000);
+    return;
+  }
+  disarmReset();
+  prog = {...DEFAULT}; save(); render();
+});
+render();
+</script>
+</body>
+</html>
